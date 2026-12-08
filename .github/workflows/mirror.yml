@@ -1,0 +1,33 @@
+name: mirror
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch RGS pack (CC0) and keep first frames only
+        run: |
+          curl -L --fail -o rgs.zip https://opengameart.org/sites/default/files/free_2d_animated_vector_game_character_sprites.zip
+          mkdir -p tmp && unzip -q rgs.zip -d tmp
+          (cd tmp && find . -type f | sed 's|^\./||' | sort) > files.txt
+          mkdir -p rgs
+          find tmp -type f \( -name 'idle_0.png' -o -name 'walk_0.png' \) | while IFS= read -r f; do
+            rel="${f#tmp/}"
+            mkdir -p "rgs/$(dirname "$rel")"
+            cp "$f" "rgs/$rel"
+          done
+          cp files.txt rgs/_files.txt
+          echo "FILES_TOTAL=$(wc -l < files.txt)"
+          echo "KEPT=$(find rgs -name '*.png' | wc -l)"
+          du -sh rgs
+          rm -rf tmp rgs.zip files.txt
+      - name: Commit
+        run: |
+          git config user.name github-actions
+          git config user.email actions@github.com
+          git add rgs
+          git commit -m "Mirror RGS CC0 parts (idle_0, walk_0)" || echo nothing to commit
+          git push
