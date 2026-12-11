@@ -1,0 +1,167 @@
+{
+ "order_bottom_to_top": [
+  "foot_R",
+  "foot_L",
+  "body",
+  "hand_R",
+  "hand_L",
+  "head",
+  "eyes",
+  "hair",
+  "mouth"
+ ],
+ "ordering_from_votes": true,
+ "votes": {
+  "body>head": 2490,
+  "body>mouth": 4,
+  "eyes>head": 93233,
+  "hair>body": 441,
+  "hair>eyes": 468,
+  "hair>head": 83049,
+  "hand_R>body": 10607,
+  "head>body": 24340,
+  "head>eyes": 499,
+  "head>hair": 5086,
+  "head>mouth": 1003,
+  "mouth>body": 976,
+  "mouth>head": 1124
+ },
+ "samples": [
+  {
+   "char": "Char 1",
+   "frame": "idle_0",
+   "variants": {
+    "foot_R": "footR1",
+    "foot_L": "footL1",
+    "body": "body1",
+    "hand_R": "handR1",
+    "hand_L": "handL1",
+    "head": "head2",
+    "hair": "hair1",
+    "eyes": "eyes6",
+    "mouth": "mouth8"
+   },
+   "gt_opaque_px": 234472,
+   "mismatch_px": 99968
+  },
+  {
+   "char": "Char 1",
+   "frame": "walk_0",
+   "variants": {
+    "foot_R": "footR1",
+    "foot_L": "footL1",
+    "body": "body1",
+    "hand_R": "handR1",
+    "hand_L": "handL1",
+    "head": "head2",
+    "hair": "hair1",
+    "eyes": "eyes6",
+    "mouth": "mouth7"
+   },
+   "gt_opaque_px": 209694,
+   "mismatch_px": 91778
+  },
+  {
+   "char": "Char 2",
+   "frame": "idle_0",
+   "variants": {
+    "foot_R": "footR1",
+    "foot_L": "footL1",
+    "body": "body1",
+    "hand_R": "handR1",
+    "hand_L": "handL1",
+    "head": "head1",
+    "hair": "hair2",
+    "eyes": "eyes6",
+    "mouth": "mouth8"
+   },
+   "gt_opaque_px": 236310,
+   "mismatch_px": 119030
+  },
+  {
+   "char": "Char 2",
+   "frame": "walk_0",
+   "variants": {
+    "foot_R": "footR1",
+    "foot_L": "footL1",
+    "body": "body1",
+    "hand_R": "handR1",
+    "hand_L": "handL1",
+    "head": "head2",
+    "hair": "hair2",
+    "eyes": "eyes6",
+    "mouth": "mouth7"
+   },
+   "gt_opaque_px": 206676,
+   "mismatch_px": 103458
+  },
+  {
+   "char": "Char 3",
+   "frame": "idle_0",
+   "variants": {
+    "foot_R": "footR1",
+    "foot_L": "footL1",
+    "body": "body1",
+    "hand_R": "handR1",
+    "hand_L": "handL1",
+    "head": "head1",
+    "hair": "hair3",
+    "eyes": "eyes6",
+    "mouth": "mouth8"
+   },
+   "gt_opaque_px": 231734,
+   "mismatch_px": 109570
+  },
+  {
+   "char": "Char 3",
+   "frame": "walk_0",
+   "variants": {
+    "foot_R": "footR1",
+    "foot_L": "footL1",
+    "body": "body1",
+    "hand_R": "handR1",
+    "hand_L": "handL1",
+    "head": "head2",
+    "hair": "hair3",
+    "eyes": "eyes6",
+    "mouth": "mouth7"
+   },
+   "gt_opaque_px": 207282,
+   "mismatch_px": 102852
+  },
+  {
+   "char": "Char 4",
+   "frame": "idle_0",
+   "variants": {
+    "foot_R": "footR1",
+    "foot_L": "footL1",
+    "body": "body1",
+    "hand_R": "handR1",
+    "hand_L": "handL1",
+    "head": "head1",
+    "hair": "hair3",
+    "eyes": "eyes6",
+    "mouth": "mouth8"
+   },
+   "gt_opaque_px": 192025,
+   "mismatch_px": 100986
+  },
+  {
+   "char": "Char 4",
+   "frame": "walk_0",
+   "variants": {
+    "foot_R": "footR1",
+    "foot_L": "footL1",
+    "body": "body1",
+    "hand_R": "handR1",
+    "hand_L": "handL1",
+    "head": "head2",
+    "hair": "hair3",
+    "eyes": "eyes6",
+    "mouth": "mouth7"
+   },
+   "gt_opaque_px": 170935,
+   "mismatch_px": 93396
+  }
+ ]
+}
