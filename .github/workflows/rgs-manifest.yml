@@ -6,6 +6,7 @@ on:
     paths:
       - "tools/rgs_manifest.py"
       - "tools/rgs_order.py"
+      - "tools/rgs_diag.py"
       - ".github/workflows/rgs-manifest.yml"
 
 permissions:
@@ -22,12 +23,13 @@ jobs:
       - run: pip install pillow numpy
       - run: python tools/rgs_manifest.py rgs rgs_manifest.json
       - run: python tools/rgs_order.py rgs rgs_order.json
+      - run: python tools/rgs_diag.py rgs rgs_order.json rgs_diag.json
       - name: Commit results
         run: |
           git config user.name "manifest-bot"
           git config user.email "manifest-bot@users.noreply.github.com"
-          git add rgs_manifest.json rgs_order.json
+          git add rgs_manifest.json rgs_order.json rgs_diag.json
           if ! git diff --cached --quiet; then
-            git commit -m "Update rgs manifest and draw order"
+            git commit -m "Update rgs manifest, draw order and diagnostics"
             git push
           fi
