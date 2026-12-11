@@ -1,0 +1,1234 @@
+{
+ "root": "rgs",
+ "count": 94,
+ "canvas_sizes": [
+  [
+   2048,
+   2048
+  ]
+ ],
+ "parts": {
+  "Free 2D Animated Vector Game Character Sprites/Animated body parts/Bodies/body1/idle_0.png": {
+   "size": [
+    2048,
+    2048
+   ],
+   "bbox": [
+    929,
+    1534,
+    1109,
+    1731
+   ],
+   "area_px": 26303
+  },
+  "Free 2D Animated Vector Game Character Sprites/Animated body parts/Bodies/body1/walk_0.png": {
+   "size": [
+    2048,
+    2048
+   ],
+   "bbox": [
+    929,
+    1534,
+    1109,
+    1731
+   ],
+   "area_px": 26303
+  },
+  "Free 2D Animated Vector Game Character Sprites/Animated body parts/Eyes/eyes1/idle_0.png": {
+   "size": [
+    2048,
+    2048
+   ],
+   "bbox": [
+    964,
+    1314,
+    1201,
+    1473
+   ],
+   "area_px": 26742
+  },
+  "Free 2D Animated Vector Game Character Sprites/Animated body parts/Eyes/eyes1/walk_0.png": {
+   "size": [
+    2048,
+    2048
+   ],
+   "bbox": [
+    1012,
+    1314,
+    1225,
+    1473
+   ],
+   "area_px": 24064
+  },
+  "Free 2D Animated Vector Game Character Sprites/Animated body parts/Eyes/eyes2/idle_0.png": {
+   "size": [
+    2048,
+    2048
+   ],
+   "bbox": [
+    964,
+    1314,
+    1201,
+    1473
+   ],
+   "area_px": 26742
+  },
+  "Free 2D Animated Vector Game Character Sprites/Animated body parts/Eyes/eyes2/walk_0.png": {
+   "size": [
+    2048,
+    2048
+   ],
+   "bbox": [
+    1012,
+    1314,
+    1225,
+    1473
+   ],
+   "area_px": 24065
+  },
+  "Free 2D Animated Vector Game Character Sprites/Animated body parts/Eyes/eyes3/idle_0.png": {
+   "size": [
+    2048,
+    2048
+   ],
+   "bbox": [
+    964,
+    1344,
+    1201,
+    1473
+   ],
+   "area_px": 20549
+  },
+  "Free 2D Animated Vector Game Character Sprites/Animated body parts/Eyes/eyes3/walk_0.png": {
+   "size": [
+    2048,
+    2048
+   ],
+   "bbox": [
+    1012,
+    1344,
+    1225,
+    1473
+   ],
+   "area_px": 18482
+  },
+  "Free 2D Animated Vector Game Character Sprites/Animated body parts/Eyes/eyes4/idle_0.png": {
+   "size": [
+    2048,
+    2048
+   ],
+   "bbox": [
+    964,
+    1344,
+    1201,
+    1473
+   ],
+   "area_px": 20549
+  },
+  "Free 2D Animated Vector Game Character Sprites/Animated body parts/Eyes/eyes4/walk_0.png": {
+   "size": [
+    2048,
+    2048
+   ],
+   "bbox": [
+    1012,
+    1344,
+    1225,
+    1473
+   ],
+   "area_px": 18483
+  },
+  "Free 2D Animated Vector Game Character Sprites/Animated body parts/Eyes/eyes5/idle_0.png": {
+   "size": [
+    2048,
+    2048
+   ],
+   "bbox": [
+    1028,
+    1370,
+    1147,
+    1423
+   ],
+   "area_px": 3026
+  },
+  "Free 2D Animated Vector Game Character Sprites/Animated body parts/Eyes/eyes5/walk_0.png": {
+   "size": [
+    2048,
+    2048
+   ],
+   "bbox": [
+    1070,
+    1371,
+    1176,
+    1423
+   ],
+   "area_px": 2720
+  },
+  "Free 2D Animated Vector Game Character Sprites/Animated body parts/Eyes/eyes6/idle_0.png": {
+   "size": [
+    2048,
+    2048
+   ],
+   "bbox": [
+    964,
+    1314,
+    1201,
+    1473
+   ],
+   "area_px": 26742
+  },
+  "Free 2D Animated Vector Game Character Sprites/Animated body parts/Eyes/eyes6/walk_0.png": {
+   "size": [
+    2048,
+    2048
+   ],
+   "bbox": [
+    1012,
+    1314,
+    1225,
+    1473
+   ],
+   "area_px": 24072
+  },
+  "Free 2D Animated Vector Game Character Sprites/Animated body parts/Eyes/eyes7/idle_0.png": {
+   "size": [
+    2048,
+    2048
+   ],
+   "bbox": [
+    964,
+    1344,
+    1201,
+    1473
+   ],
+   "area_px": 20549
+  },
+  "Free 2D Animated Vector Game Character Sprites/Animated body parts/Eyes/eyes7/walk_0.png": {
+   "size": [
+    2048,
+    2048
+   ],
+   "bbox": [
+    1012,
+    1344,
+    1225,
+    1473
+   ],
+   "area_px": 18484
+  },
+  "Free 2D Animated Vector Game Character Sprites/Animated body parts/Hairs/hair1/idle_0.png": {
+   "size": [
+    2048,
+    2048
+   ],
+   "bbox": [
+    756,
+    1083,
+    1299,
+    1460
+   ],
+   "area_px": 99900
+  },
+  "Free 2D Animated Vector Game Character Sprites/Animated body parts/Hairs/hair1/walk_0.png": {
+   "size": [
+    2048,
+    2048
+   ],
+   "bbox": [
+    807,
+    1083,
+    1296,
+    1460
+   ],
+   "area_px": 89931
+  },
+  "Free 2D Animated Vector Game Character Sprites/Animated body parts/Hairs/hair2/idle_0.png": {
+   "size": [
+    2048,
+    2048
+   ],
+   "bbox": [
+    769,
+    1118,
+    1243,
+    1592
+   ],
+   "area_px": 139248
+  },
+  "Free 2D Animated Vector Game Character Sprites/Animated body parts/Hairs/hair2/walk_0.png": {
+   "size": [
+    2048,
+    2048
+   ],
+   "bbox": [
+    819,
+    1118,
+    1245,
+    1592
+   ],
+   "area_px": 125339
+  },
+  "Free 2D Animated Vector Game Character Sprites/Animated body parts/Hairs/hair3/idle_0.png": {
+   "size": [
+    2048,
+    2048
+   ],
+   "bbox": [
+    844,
+    1033,
+    1272,
+    1270
+   ],
+   "area_px": 52806
+  },
+  "Free 2D Animated Vector Game Character Sprites/Animated body parts/Hairs/hair3/walk_0.png": {
+   "size": [
+    2048,
+    2048
+   ],
+   "bbox": [
+    886,
+    1033,
+    1271,
+    1270
+   ],
+   "area_px": 47553
+  },
+  "Free 2D Animated Vector Game Character Sprites/Animated body parts/Heads/head1/idle_0.png": {
+   "size": [
+    2048,
+    2048
+   ],
+   "bbox": [
+    798,
+    1180,
+    1231,
+    1612
+   ],
+   "area_px": 147252
+  },
+  "Free 2D Animated Vector Game Character Sprites/Animated body parts/Heads/head1/walk_0.png": {
+   "size": [
+    2048,
+    2048
+   ],
+   "bbox": [
+    821,
+    1180,
+    1211,
+    1612
+   ],
+   "area_px": 132594
+  },
+  "Free 2D Animated Vector Game Character Sprites/Animated body parts/Heads/head2/idle_0.png": {
+   "size": [
+    2048,
+    2048
+   ],
+   "bbox": [
+    798,
+    1180,
+    1231,
+    1612
+   ],
+   "area_px": 147252
+  },
+  "Free 2D Animated Vector Game Character Sprites/Animated body parts/Heads/head2/walk_0.png": {
+   "size": [
+    2048,
+    2048
+   ],
+   "bbox": [
+    821,
+    1180,
+    1211,
+    1612
+   ],
+   "area_px": 132549
+  },
+  "Free 2D Animated Vector Game Character Sprites/Animated body parts/Heads/head3/idle_0.png": {
+   "size": [
+    2048,
+    2048
+   ],
+   "bbox": [
+    778,
+    1159,
+    1257,
+    1638
+   ],
+   "area_px": 163817
+  },
+  "Free 2D Animated Vector Game Character Sprites/Animated body parts/Heads/head3/walk_0.png": {
+   "size": [
+    2048,
+    2048
+   ],
+   "bbox": [
+    803,
+    1159,
+    1234,
+    1638
+   ],
+   "area_px": 147439
+  },
+  "Free 2D Animated Vector Game Character Sprites/Animated body parts/Horns/horn1/idle_0.png": {
+   "size": [
+    2048,
+    2048
+   ],
+   "bbox": [
+    919,
+    1048,
+    1223,
+    1326
+   ],
+   "area_px": 29413
+  },
+  "Free 2D Animated Vector Game Character Sprites/Animated body parts/Horns/horn1/walk_0.png": {
+   "size": [
+    2048,
+    2048
+   ],
+   "bbox": [
+    930,
+    1048,
+    1203,
+    1326
+   ],
+   "area_px": 26489
+  },
+  "Free 2D Animated Vector Game Character Sprites/Animated body parts/Horns/horn2/idle_0.png": {
+   "size": [
+    2048,
+    2048
+   ],
+   "bbox": [
+    726,
+    1176,
+    1326,
+    1365
+   ],
+   "area_px": 26697
+  },
+  "Free 2D Animated Vector Game Character Sprites/Animated body parts/Horns/horn2/walk_0.png": {
+   "size": [
+    2048,
+    2048
+   ],
+   "bbox": [
+    756,
+    1176,
+    1296,
+    1365
+   ],
+   "area_px": 24040
+  },
+  "Free 2D Animated Vector Game Character Sprites/Animated body parts/Horns/horn3/idle_0.png": {
+   "size": [
+    2048,
+    2048
+   ],
+   "bbox": [
+    1030,
+    1073,
+    1217,
+    1326
+   ],
+   "area_px": 17296
+  },
+  "Free 2D Animated Vector Game Character Sprites/Animated body parts/Horns/horn3/walk_0.png": {
+   "size": [
+    2048,
+    2048
+   ],
+   "bbox": [
+    1029,
+    1073,
+    1198,
+    1326
+   ],
+   "area_px": 15580
+  },
+  "Free 2D Animated Vector Game Character Sprites/Animated body parts/Horns/horn4/idle_0.png": {
+   "size": [
+    2048,
+    2048
+   ],
+   "bbox": [
+    787,
+    1193,
+    1326,
+    1365
+   ],
+   "area_px": 25348
+  },
+  "Free 2D Animated Vector Game Character Sprites/Animated body parts/Horns/horn4/walk_0.png": {
+   "size": [
+    2048,
+    2048
+   ],
+   "bbox": [
+    810,
+    1193,
+    1296,
+    1365
+   ],
+   "area_px": 22827
+  },
+  "Free 2D Animated Vector Game Character Sprites/Animated body parts/Horns/horn5/idle_0.png": {
+   "size": [
+    2048,
+    2048
+   ],
+   "bbox": [
+    666,
+    1207,
+    1358,
+    1457
+   ],
+   "area_px": 65570
+  },
+  "Free 2D Animated Vector Game Character Sprites/Animated body parts/Horns/horn5/walk_0.png": {
+   "size": [
+    2048,
+    2048
+   ],
+   "bbox": [
+    701,
+    1207,
+    1325,
+    1457
+   ],
+   "area_px": 59060
+  },
+  "Free 2D Animated Vector Game Character Sprites/Animated body parts/Left feet/footL1/idle_0.png": {
+   "size": [
+    2048,
+    2048
+   ],
+   "bbox": [
+    1038,
+    1726,
+    1126,
+    1783
+   ],
+   "area_px": 3651
+  },
+  "Free 2D Animated Vector Game Character Sprites/Animated body parts/Left feet/footL1/walk_0.png": {
+   "size": [
+    2048,
+    2048
+   ],
+   "bbox": [
+    1068,
+    1726,
+    1156,
+    1783
+   ],
+   "area_px": 3649
+  },
+  "Free 2D Animated Vector Game Character Sprites/Animated body parts/Left hands/handL1/idle_0.png": {
+   "size": [
+    2048,
+    2048
+   ],
+   "bbox": [
+    1103,
+    1585,
+    1237,
+    1719
+   ],
+   "area_px": 12951
+  },
+  "Free 2D Animated Vector Game Character Sprites/Animated body parts/Left hands/handL1/walk_0.png": {
+   "size": [
+    2048,
+    2048
+   ],
+   "bbox": [
+    841,
+    1585,
+    975,
+    1719
+   ],
+   "area_px": 12951
+  },
+  "Free 2D Animated Vector Game Character Sprites/Animated body parts/Left wings/wingL1/idle_0.png": {
+   "size": [
+    2048,
+    2048
+   ],
+   "bbox": [
+    1139,
+    1141,
+    1448,
+    1415
+   ],
+   "area_px": 38106
+  },
+  "Free 2D Animated Vector Game Character Sprites/Animated body parts/Left wings/wingL1/walk_0.png": {
+   "size": [
+    2048,
+    2048
+   ],
+   "bbox": [
+    1139,
+    1150,
+    1448,
+    1424
+   ],
+   "area_px": 38109
+  },
+  "Free 2D Animated Vector Game Character Sprites/Animated body parts/Mouths/mouth1/idle_0.png": {
+   "size": [
+    2048,
+    2048
+   ],
+   "bbox": [
+    1040,
+    1506,
+    1112,
+    1532
+   ],
+   "area_px": 591
+  },
+  "Free 2D Animated Vector Game Character Sprites/Animated body parts/Mouths/mouth1/walk_0.png": {
+   "size": [
+    2048,
+    2048
+   ],
+   "bbox": [
+    1080,
+    1506,
+    1145,
+    1532
+   ],
+   "area_px": 537
+  },
+  "Free 2D Animated Vector Game Character Sprites/Animated body parts/Mouths/mouth2/idle_0.png": {
+   "size": [
+    2048,
+    2048
+   ],
+   "bbox": [
+    1000,
+    1509,
+    1117,
+    1542
+   ],
+   "area_px": 1230
+  },
+  "Free 2D Animated Vector Game Character Sprites/Animated body parts/Mouths/mouth2/walk_0.png": {
+   "size": [
+    2048,
+    2048
+   ],
+   "bbox": [
+    1044,
+    1509,
+    1150,
+    1542
+   ],
+   "area_px": 1108
+  },
+  "Free 2D Animated Vector Game Character Sprites/Animated body parts/Mouths/mouth3/idle_0.png": {
+   "size": [
+    2048,
+    2048
+   ],
+   "bbox": [
+    1057,
+    1503,
+    1109,
+    1555
+   ],
+   "area_px": 2108
+  },
+  "Free 2D Animated Vector Game Character Sprites/Animated body parts/Mouths/mouth3/walk_0.png": {
+   "size": [
+    2048,
+    2048
+   ],
+   "bbox": [
+    1096,
+    1503,
+    1142,
+    1555
+   ],
+   "area_px": 1903
+  },
+  "Free 2D Animated Vector Game Character Sprites/Animated body parts/Mouths/mouth4/idle_0.png": {
+   "size": [
+    2048,
+    2048
+   ],
+   "bbox": [
+    998,
+    1510,
+    1098,
+    1543
+   ],
+   "area_px": 1201
+  },
+  "Free 2D Animated Vector Game Character Sprites/Animated body parts/Mouths/mouth4/walk_0.png": {
+   "size": [
+    2048,
+    2048
+   ],
+   "bbox": [
+    1043,
+    1510,
+    1132,
+    1543
+   ],
+   "area_px": 1083
+  },
+  "Free 2D Animated Vector Game Character Sprites/Animated body parts/Mouths/mouth5/idle_0.png": {
+   "size": [
+    2048,
+    2048
+   ],
+   "bbox": [
+    986,
+    1501,
+    1121,
+    1608
+   ],
+   "area_px": 4712
+  },
+  "Free 2D Animated Vector Game Character Sprites/Animated body parts/Mouths/mouth5/walk_0.png": {
+   "size": [
+    2048,
+    2048
+   ],
+   "bbox": [
+    1031,
+    1501,
+    1153,
+    1608
+   ],
+   "area_px": 4248
+  },
+  "Free 2D Animated Vector Game Character Sprites/Animated body parts/Mouths/mouth6/idle_0.png": {
+   "size": [
+    2048,
+    2048
+   ],
+   "bbox": [
+    981,
+    1464,
+    1121,
+    1542
+   ],
+   "area_px": 6014
+  },
+  "Free 2D Animated Vector Game Character Sprites/Animated body parts/Mouths/mouth6/walk_0.png": {
+   "size": [
+    2048,
+    2048
+   ],
+   "bbox": [
+    1027,
+    1464,
+    1153,
+    1542
+   ],
+   "area_px": 5416
+  },
+  "Free 2D Animated Vector Game Character Sprites/Animated body parts/Mouths/mouth7/idle_0.png": {
+   "size": [
+    2048,
+    2048
+   ],
+   "bbox": [
+    1057,
+    1467,
+    1132,
+    1555
+   ],
+   "area_px": 5248
+  },
+  "Free 2D Animated Vector Game Character Sprites/Animated body parts/Mouths/mouth7/walk_0.png": {
+   "size": [
+    2048,
+    2048
+   ],
+   "bbox": [
+    1095,
+    1467,
+    1163,
+    1555
+   ],
+   "area_px": 4734
+  },
+  "Free 2D Animated Vector Game Character Sprites/Animated body parts/Mouths/mouth8/idle_0.png": {
+   "size": [
+    2048,
+    2048
+   ],
+   "bbox": [
+    966,
+    1463,
+    1137,
+    1587
+   ],
+   "area_px": 14434
+  },
+  "Free 2D Animated Vector Game Character Sprites/Animated body parts/Mouths/mouth8/walk_0.png": {
+   "size": [
+    2048,
+    2048
+   ],
+   "bbox": [
+    1014,
+    1463,
+    1168,
+    1587
+   ],
+   "area_px": 12995
+  },
+  "Free 2D Animated Vector Game Character Sprites/Animated body parts/Right feet/footR1/idle_0.png": {
+   "size": [
+    2048,
+    2048
+   ],
+   "bbox": [
+    929,
+    1726,
+    1018,
+    1783
+   ],
+   "area_px": 3650
+  },
+  "Free 2D Animated Vector Game Character Sprites/Animated body parts/Right feet/footR1/walk_0.png": {
+   "size": [
+    2048,
+    2048
+   ],
+   "bbox": [
+    890,
+    1726,
+    978,
+    1783
+   ],
+   "area_px": 3646
+  },
+  "Free 2D Animated Vector Game Character Sprites/Animated body parts/Right hands/handR1/idle_0.png": {
+   "size": [
+    2048,
+    2048
+   ],
+   "bbox": [
+    799,
+    1585,
+    933,
+    1719
+   ],
+   "area_px": 12964
+  },
+  "Free 2D Animated Vector Game Character Sprites/Animated body parts/Right hands/handR1/walk_0.png": {
+   "size": [
+    2048,
+    2048
+   ],
+   "bbox": [
+    1020,
+    1585,
+    1154,
+    1719
+   ],
+   "area_px": 12963
+  },
+  "Free 2D Animated Vector Game Character Sprites/Animated body parts/Right weapons/weaponR1/idle_0.png": {
+   "size": [
+    2048,
+    2048
+   ],
+   "bbox": [
+    846,
+    1487,
+    1353,
+    1762
+   ],
+   "area_px": 77682
+  },
+  "Free 2D Animated Vector Game Character Sprites/Animated body parts/Right weapons/weaponR1/walk_0.png": {
+   "size": [
+    2048,
+    2048
+   ],
+   "bbox": [
+    846,
+    1488,
+    1353,
+    1762
+   ],
+   "area_px": 77564
+  },
+  "Free 2D Animated Vector Game Character Sprites/Animated body parts/Right weapons/weaponR2/idle_0.png": {
+   "size": [
+    2048,
+    2048
+   ],
+   "bbox": [
+    658,
+    1376,
+    1502,
+    1789
+   ],
+   "area_px": 159521
+  },
+  "Free 2D Animated Vector Game Character Sprites/Animated body parts/Right weapons/weaponR2/walk_0.png": {
+   "size": [
+    2048,
+    2048
+   ],
+   "bbox": [
+    658,
+    1376,
+    1502,
+    1789
+   ],
+   "area_px": 159738
+  },
+  "Free 2D Animated Vector Game Character Sprites/Animated body parts/Right weapons/weaponR3/idle_0.png": {
+   "size": [
+    2048,
+    2048
+   ],
+   "bbox": [
+    648,
+    1518,
+    1496,
+    1775
+   ],
+   "area_px": 130391
+  },
+  "Free 2D Animated Vector Game Character Sprites/Animated body parts/Right weapons/weaponR3/walk_0.png": {
+   "size": [
+    2048,
+    2048
+   ],
+   "bbox": [
+    648,
+    1518,
+    1496,
+    1776
+   ],
+   "area_px": 130454
+  },
+  "Free 2D Animated Vector Game Character Sprites/Animated body parts/Right wings/wingR1/idle_0.png": {
+   "size": [
+    2048,
+    2048
+   ],
+   "bbox": [
+    550,
+    933,
+    885,
+    1429
+   ],
+   "area_px": 67903
+  },
+  "Free 2D Animated Vector Game Character Sprites/Animated body parts/Right wings/wingR1/walk_0.png": {
+   "size": [
+    2048,
+    2048
+   ],
+   "bbox": [
+    550,
+    942,
+    885,
+    1437
+   ],
+   "area_px": 67897
+  },
+  "Free 2D Animated Vector Game Character Sprites/Full body animated characters/Char 1/no hands/idle_0.png": {
+   "size": [
+    2048,
+    2048
+   ],
+   "bbox": [
+    756,
+    1083,
+    1299,
+    1783
+   ],
+   "area_px": 213862
+  },
+  "Free 2D Animated Vector Game Character Sprites/Full body animated characters/Char 1/no hands/walk_0.png": {
+   "size": [
+    2048,
+    2048
+   ],
+   "bbox": [
+    807,
+    1083,
+    1296,
+    1783
+   ],
+   "area_px": 196863
+  },
+  "Free 2D Animated Vector Game Character Sprites/Full body animated characters/Char 1/with hands/idle_0.png": {
+   "size": [
+    2048,
+    2048
+   ],
+   "bbox": [
+    756,
+    1083,
+    1299,
+    1783
+   ],
+   "area_px": 239777
+  },
+  "Free 2D Animated Vector Game Character Sprites/Full body animated characters/Char 1/with hands/walk_0.png": {
+   "size": [
+    2048,
+    2048
+   ],
+   "bbox": [
+    807,
+    1083,
+    1296,
+    1783
+   ],
+   "area_px": 213889
+  },
+  "Free 2D Animated Vector Game Character Sprites/Full body animated characters/Char 2/no hands/idle_0.png": {
+   "size": [
+    2048,
+    2048
+   ],
+   "bbox": [
+    769,
+    1118,
+    1243,
+    1783
+   ],
+   "area_px": 215124
+  },
+  "Free 2D Animated Vector Game Character Sprites/Full body animated characters/Char 2/no hands/walk_0.png": {
+   "size": [
+    2048,
+    2048
+   ],
+   "bbox": [
+    819,
+    1118,
+    1245,
+    1783
+   ],
+   "area_px": 193101
+  },
+  "Free 2D Animated Vector Game Character Sprites/Full body animated characters/Char 2/with hands/idle_0.png": {
+   "size": [
+    2048,
+    2048
+   ],
+   "bbox": [
+    769,
+    1118,
+    1243,
+    1783
+   ],
+   "area_px": 240995
+  },
+  "Free 2D Animated Vector Game Character Sprites/Full body animated characters/Char 2/with hands/walk_0.png": {
+   "size": [
+    2048,
+    2048
+   ],
+   "bbox": [
+    819,
+    1118,
+    1245,
+    1783
+   ],
+   "area_px": 210236
+  },
+  "Free 2D Animated Vector Game Character Sprites/Full body animated characters/Char 3/no hands/idle_0.png": {
+   "size": [
+    2048,
+    2048
+   ],
+   "bbox": [
+    798,
+    1033,
+    1272,
+    1783
+   ],
+   "area_px": 211351
+  },
+  "Free 2D Animated Vector Game Character Sprites/Full body animated characters/Char 3/no hands/walk_0.png": {
+   "size": [
+    2048,
+    2048
+   ],
+   "bbox": [
+    821,
+    1033,
+    1271,
+    1783
+   ],
+   "area_px": 194718
+  },
+  "Free 2D Animated Vector Game Character Sprites/Full body animated characters/Char 3/with hands/idle_0.png": {
+   "size": [
+    2048,
+    2048
+   ],
+   "bbox": [
+    798,
+    1033,
+    1272,
+    1783
+   ],
+   "area_px": 237266
+  },
+  "Free 2D Animated Vector Game Character Sprites/Full body animated characters/Char 3/with hands/walk_0.png": {
+   "size": [
+    2048,
+    2048
+   ],
+   "bbox": [
+    820,
+    1033,
+    1271,
+    1783
+   ],
+   "area_px": 211666
+  },
+  "Free 2D Animated Vector Game Character Sprites/Full body animated characters/Char 4/no hands/idle_0.png": {
+   "size": [
+    2048,
+    2048
+   ],
+   "bbox": [
+    798,
+    1180,
+    1231,
+    1783
+   ],
+   "area_px": 170586
+  },
+  "Free 2D Animated Vector Game Character Sprites/Full body animated characters/Char 4/no hands/walk_0.png": {
+   "size": [
+    2048,
+    2048
+   ],
+   "bbox": [
+    820,
+    1180,
+    1225,
+    1783
+   ],
+   "area_px": 157215
+  },
+  "Free 2D Animated Vector Game Character Sprites/Full body animated characters/Char 4/with hands/idle_0.png": {
+   "size": [
+    2048,
+    2048
+   ],
+   "bbox": [
+    798,
+    1180,
+    1237,
+    1783
+   ],
+   "area_px": 196501
+  },
+  "Free 2D Animated Vector Game Character Sprites/Full body animated characters/Char 4/with hands/walk_0.png": {
+   "size": [
+    2048,
+    2048
+   ],
+   "bbox": [
+    821,
+    1180,
+    1225,
+    1783
+   ],
+   "area_px": 174296
+  },
+  "Free 2D Animated Vector Game Character Sprites/Full body animated characters/Enemies/Enemy 1/idle_0.png": {
+   "size": [
+    2048,
+    2048
+   ],
+   "bbox": [
+    798,
+    1048,
+    1237,
+    1783
+   ],
+   "area_px": 209283
+  },
+  "Free 2D Animated Vector Game Character Sprites/Full body animated characters/Enemies/Enemy 1/walk_0.png": {
+   "size": [
+    2048,
+    2048
+   ],
+   "bbox": [
+    821,
+    1048,
+    1225,
+    1783
+   ],
+   "area_px": 185765
+  },
+  "Free 2D Animated Vector Game Character Sprites/Full body animated characters/Enemies/Enemy 2/idle_0.png": {
+   "size": [
+    2048,
+    2048
+   ],
+   "bbox": [
+    787,
+    1180,
+    1326,
+    1783
+   ],
+   "area_px": 207486
+  },
+  "Free 2D Animated Vector Game Character Sprites/Full body animated characters/Enemies/Enemy 2/walk_0.png": {
+   "size": [
+    2048,
+    2048
+   ],
+   "bbox": [
+    810,
+    1180,
+    1296,
+    1783
+   ],
+   "area_px": 184187
+  },
+  "Free 2D Animated Vector Game Character Sprites/Full body animated characters/Enemies/Enemy 4/idle_0.png": {
+   "size": [
+    2048,
+    2048
+   ],
+   "bbox": [
+    666,
+    1180,
+    1358,
+    1783
+   ],
+   "area_px": 241600
+  },
+  "Free 2D Animated Vector Game Character Sprites/Full body animated characters/Enemies/Enemy 4/walk_0.png": {
+   "size": [
+    2048,
+    2048
+   ],
+   "bbox": [
+    701,
+    1180,
+    1325,
+    1783
+   ],
+   "area_px": 213861
+  }
+ }
+}
