@@ -5,6 +5,7 @@ on:
   push:
     paths:
       - "tools/rgs_manifest.py"
+      - "tools/rgs_order.py"
       - ".github/workflows/rgs-manifest.yml"
 
 permissions:
@@ -18,14 +19,15 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install pillow
+      - run: pip install pillow numpy
       - run: python tools/rgs_manifest.py rgs rgs_manifest.json
-      - name: Commit manifest
+      - run: python tools/rgs_order.py rgs rgs_order.json
+      - name: Commit results
         run: |
           git config user.name "manifest-bot"
           git config user.email "manifest-bot@users.noreply.github.com"
-          git add rgs_manifest.json
+          git add rgs_manifest.json rgs_order.json
           if ! git diff --cached --quiet; then
-            git commit -m "Update rgs manifest"
+            git commit -m "Update rgs manifest and draw order"
             git push
           fi
