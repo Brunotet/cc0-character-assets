@@ -7,6 +7,7 @@ on:
       - "tools/rgs_manifest.py"
       - "tools/rgs_order.py"
       - "tools/rgs_diag.py"
+      - "tools/rgs_demo.py"
       - ".github/workflows/rgs-manifest.yml"
 
 permissions:
@@ -21,15 +22,18 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install pillow numpy
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
       - run: python tools/rgs_manifest.py rgs rgs_manifest.json
       - run: python tools/rgs_order.py rgs rgs_order.json
       - run: python tools/rgs_diag.py rgs rgs_order.json rgs_diag.json
+      - run: python tools/rgs_demo.py rgs out/char1 --char "Char 1"
+      - run: python tools/rgs_demo.py rgs out/char2 --char "Char 2"
       - name: Commit results
         run: |
           git config user.name "manifest-bot"
           git config user.email "manifest-bot@users.noreply.github.com"
-          git add rgs_manifest.json rgs_order.json rgs_diag.json
+          git add rgs_manifest.json rgs_order.json rgs_diag.json out
           if ! git diff --cached --quiet; then
-            git commit -m "Update rgs manifest, draw order and diagnostics"
+            git commit -m "Update manifest, draw order, diagnostics and demo videos"
             git push
           fi
