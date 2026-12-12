@@ -1,0 +1,84 @@
+{
+ "char": "Char 2",
+ "variants": {
+  "foot_R": "footR1",
+  "foot_L": "footL1",
+  "body": "body1",
+  "hand_R": "handR1",
+  "hand_L": "handL1",
+  "head": "head1",
+  "hair": "hair2",
+  "eyes": "eyes2",
+  "mouth": "mouth1"
+ },
+ "tint_gains": {
+  "foot_R": null,
+  "foot_L": null,
+  "body": [
+   0.2,
+   0.6504,
+   0.5921
+  ],
+  "hand_R": null,
+  "hand_L": null,
+  "head": [
+   0.8906,
+   0.7551,
+   0.6282
+  ],
+  "eyes": [
+   0.2,
+   0.2,
+   0.2
+  ],
+  "hair": [
+   0.8325,
+   0.2011,
+   0.4637
+  ],
+  "mouth": null
+ },
+ "tint_residuals": {
+  "foot_R": {
+   "tinted_err": 0.0,
+   "raw_err": 0.0
+  },
+  "foot_L": {
+   "tinted_err": 0.0,
+   "raw_err": 0.0
+  },
+  "body": {
+   "tinted_err": 2.79,
+   "raw_err": 74.25
+  },
+  "hand_R": {
+   "tinted_err": 0.0,
+   "raw_err": 0.0
+  },
+  "hand_L": {
+   "tinted_err": 0.0,
+   "raw_err": 0.0
+  },
+  "head": {
+   "tinted_err": 5.8,
+   "raw_err": 51.65
+  },
+  "eyes": {
+   "tinted_err": 1.79,
+   "raw_err": 96.44
+  },
+  "hair": {
+   "tinted_err": 0.17,
+   "raw_err": 99.73
+  },
+  "mouth": {
+   "tinted_err": 0.24,
+   "raw_err": 0.24
+  }
+ },
+ "rest_pose_mismatch_px": 0,
+ "rest_pose_opaque_px": 236310,
+ "rest_pose_mismatch_pct": 0.0,
+ "drawings": 72,
+ "video": "out/char2/demo.mp4"
+}
